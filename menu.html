@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Menu - Delicious Bites</title>
+    <link rel="stylesheet" href="menu.css" />
+  </head>
+  <body>
+    <header>
+      <h2>logo</h2>
+
+      <nav>
+        <div class="serach-bar">
+          <div class="search-input-group">
+            <span><ion-icon name="location-outline"></ion-icon></span>
+            <input type="text" class="location" placeholder="Location" />
+          </div>
+          <div class="search-input-group">
+            <span><ion-icon name="search-outline"></ion-icon></span>
+            <input type="text" placeholder="Search menu..." />
+          </div>
+        </div>
+        <a href="/home.html">Home</a>
+        <a href="/restaurants.html">Restaurants</a>
+        <a href="/about.html">About Us</a>
+        <a href="/contact.html">Contact</a>
+      </nav>
+    </header>
+
+    <section class="menu-categories">
+      <button class="category-btn active">All</button>
+      <button class="category-btn">Starters</button>
+      <button class="category-btn">Main Course</button>
+      <button class="category-btn">Desserts</button>
+      <button class="category-btn">Beverages</button>
+    </section>
+
+    <main class="menu-container">
+      <!-- Item 1 -->
+      <div class="menu-card">
+        <div class="card-image">
+          <img
+            src="https://images.unsplash.com/photo-1513104890138-7c749659a591?q=80&w=2070&auto=format&fit=crop"
+            alt="Pizza"
+          />
+          <span class="badge available">Available</span>
+        </div>
+        <div class="card-content">
+          <div class="card-header">
+            <h3 class="item-name">Margherita Pizza</h3>
+            <span class="item-price">$12.99</span>
+          </div>
+          <p class="item-desc">
+            Classic delight with 100% Real mozzarella cheese.
+          </p>
+          <div class="card-footer">
+            <span class="category-tag">Main Course</span>
+            <button class="add-btn">Add</button>
+          </div>
+        </div>
+      </div>
+       <!-- Item 1 -->
+      <div class="menu-card">
+        <div class="card-image">
+          <img
+          src="https://img.freepik.com/premium-psd/plate-food-with-variety-items-it-transparent-background_1232542-38166.jpg"
+          alt="burger"
+          />
+          <span class="badge available">Available</span>
+        </div>
+        <div class="card-content">
+          <div class="card-header">
+            <h3 class="item-name">Margherita Pizza</h3>
+            <span class="item-price">$12.99</span>
+          </div>
+          <p class="item-desc">
+            Classic delight with 100% Real mozzarella cheese.
+          </p>
+          <div class="card-footer">
+            <span class="category-tag">Main Course</span>
+            <button class="add-btn">Add</button>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <script
+      type="module"
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"
+    ></script>
+    <script
+      nomodule
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"
+    ></script>
+  </body>
+</html>
